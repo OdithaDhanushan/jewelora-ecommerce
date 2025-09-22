@@ -1,0 +1,288 @@
+/* ShopButton.css - Reusable button component styles */
+
+.shop-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-weight: 700;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    white-space: nowrap;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+    letter-spacing: 0.5px;
+}
+
+/* Sizes */
+.shop-button--small {
+    padding: 8px 16px;
+    font-size: 0.875rem;
+    min-height: 36px;
+}
+
+.shop-button--medium {
+    padding: 12px 24px;
+    font-size: 1rem;
+    min-height: 44px;
+}
+
+.shop-button--large {
+    padding: 16px 32px;
+    font-size: 1.125rem;
+    min-height: 52px;
+}
+
+.shop-button--xl {
+    padding: 20px 40px;
+    font-size: 1.25rem;
+    min-height: 60px;
+}
+
+/* Variants */
+.shop-button--primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.shop-button--primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+    background: linear-gradient(135deg, #5a6fd8 0%, #6a4190 100%);
+    color: #ffffff;
+}
+
+.shop-button--secondary {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(240, 147, 251, 0.3);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.shop-button--secondary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(240, 147, 251, 0.4);
+    background: linear-gradient(135deg, #e081e9 0%, #e3455a 100%);
+    color: #ffffff;
+}
+
+.shop-button--success {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(79, 172, 254, 0.3);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.shop-button--success:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(79, 172, 254, 0.4);
+    color: #ffffff;
+}
+
+.shop-button--warning {
+    background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+    color: #333333;
+    box-shadow: 0 4px 15px rgba(250, 112, 154, 0.3);
+    text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8);
+    font-weight: 800;
+}
+
+.shop-button--warning:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(250, 112, 154, 0.4);
+    color: #333333;
+}
+
+.shop-button--outline {
+    background: transparent;
+    color: #667eea;
+    border: 2px solid #667eea;
+    box-shadow: none;
+    font-weight: 700;
+}
+
+.shop-button--outline:hover {
+    background: #667eea;
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.shop-button--ghost {
+    background: transparent;
+    color: #667eea;
+    box-shadow: none;
+    font-weight: 700;
+}
+
+.shop-button--ghost:hover {
+    background: rgba(102, 126, 234, 0.1);
+    transform: translateY(-1px);
+    color: #5a6fd8;
+}
+
+.shop-button--gradient-gold {
+    background: linear-gradient(135deg, #ffd700 0%, #ffb347 100%);
+    color: #2c2c2c;
+    box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+    text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8);
+    font-weight: 800;
+}
+
+.shop-button--gradient-gold:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 215, 0, 0.4);
+    background: linear-gradient(135deg, #ffc500 0%, #ff9500 100%);
+    color: #2c2c2c;
+}
+
+.shop-button--gradient-emerald {
+    background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(17, 153, 142, 0.3);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.shop-button--gradient-emerald:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(17, 153, 142, 0.4);
+    color: #ffffff;
+}
+
+.shop-button--gradient-royal {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.shop-button--gradient-royal:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+    color: #ffffff;
+}
+
+/* States */
+.shop-button--disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+.shop-button--loading {
+    cursor: wait;
+}
+
+.shop-button--loading .shop-button__text {
+    opacity: 0.7;
+}
+
+/* Elements */
+.shop-button__icon {
+    display: flex;
+    align-items: center;
+    font-size: 1.1em;
+}
+
+.shop-button__icon--left {
+    margin-right: 4px;
+}
+
+.shop-button__icon--right {
+    margin-left: 4px;
+}
+
+.shop-button__spinner {
+    animation: spin 1s linear infinite;
+}
+
+.shop-button__text {
+    flex: 1;
+}
+
+/* Animations */
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Active state */
+.shop-button:active {
+    transform: translateY(0) !important;
+}
+
+/* Focus state */
+.shop-button:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .shop-button--large {
+        padding: 14px 28px;
+        font-size: 1rem;
+        min-height: 48px;
+    }
+    
+    .shop-button--xl {
+        padding: 16px 32px;
+        font-size: 1.125rem;
+        min-height: 52px;
+    }
+}
+
+/* Special CTA Styles */
+.shop-button--hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #ffffff;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.shop-button--hero:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(102, 126, 234, 0.5);
+    color: #ffffff;
+}
+
+.shop-button--shop-now {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #ffffff;
+    font-weight: 700;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.shop-button--shop-now:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+    color: #ffffff;
+}
+
+.shop-button--newsletter {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    color: #ffffff;
+    border-radius: 8px;
+    font-weight: 700;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.shop-button--newsletter:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #3d8bfe 0%, #00d4fe 100%);
+    color: #ffffff;
+}

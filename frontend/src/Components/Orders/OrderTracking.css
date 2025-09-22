@@ -1,0 +1,554 @@
+.order-tracking-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.tracking-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.tracking-header h1 {
+    color: #333;
+    margin: 0 0 10px 0;
+    font-size: 2rem;
+}
+
+.order-number {
+    font-family: 'Courier New', monospace;
+    font-size: 1.2rem;
+    color: #007bff;
+    font-weight: bold;
+}
+
+/* Status Card */
+.status-card {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.status-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    color: white;
+    flex-shrink: 0;
+}
+
+.status-content h2 {
+    margin: 0 0 10px 0;
+    font-size: 1.8rem;
+}
+
+.status-content p {
+    margin: 0 0 10px 0;
+    color: #666;
+    font-size: 1.1rem;
+}
+
+.estimated-delivery {
+    background: #e3f2fd;
+    padding: 10px 15px;
+    border-radius: 6px;
+    border-left: 4px solid #2196f3;
+    margin-top: 15px;
+}
+
+/* Progress Section */
+.progress-section {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.progress-section h3 {
+    margin: 0 0 20px 0;
+    color: #333;
+    font-size: 1.3rem;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: #e9ecef;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #007bff, #28a745);
+    transition: width 0.5s ease;
+}
+
+.progress-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #666;
+}
+
+.progress-labels span {
+    text-align: center;
+    flex: 1;
+    padding: 5px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.progress-labels span.active {
+    background: #e3f2fd;
+    color: #007bff;
+    font-weight: bold;
+}
+
+/* Tracking Info Card */
+.tracking-info-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.tracking-info-card h3 {
+    margin: 0 0 20px 0;
+    color: #333;
+    font-size: 1.3rem;
+}
+
+.tracking-details {
+    display: grid;
+    gap: 15px;
+}
+
+.tracking-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.tracking-item:last-child {
+    border-bottom: none;
+}
+
+.tracking-number {
+    font-family: 'Courier New', monospace;
+    background: #e3f2fd;
+    padding: 5px 10px;
+    border-radius: 4px;
+    color: #007bff;
+    font-weight: bold;
+}
+
+/* Order Details Card */
+.order-details-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.order-details-card h3 {
+    margin: 0 0 20px 0;
+    color: #333;
+    font-size: 1.3rem;
+}
+
+.order-details-grid {
+    display: grid;
+    gap: 15px;
+}
+
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.detail-item:last-child {
+    border-bottom: none;
+}
+
+.payment-status {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.payment-status.paid {
+    background: #d4edda;
+    color: #155724;
+}
+
+.payment-status.pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.payment-status.failed {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* Order Items Card */
+.order-items-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.order-items-card h3 {
+    margin: 0 0 20px 0;
+    color: #333;
+    font-size: 1.3rem;
+}
+
+.order-item {
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    background: #f8f9fa;
+}
+
+.order-item:last-child {
+    margin-bottom: 0;
+}
+
+.item-image {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    overflow: hidden;
+    background: white;
+    flex-shrink: 0;
+}
+
+.item-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.item-details {
+    flex: 1;
+}
+
+.item-details h4 {
+    margin: 0 0 8px 0;
+    color: #333;
+    font-size: 1.1rem;
+}
+
+.item-details p {
+    margin: 4px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.customization {
+    margin-top: 10px;
+    padding: 8px;
+    background: white;
+    border-radius: 4px;
+    border-left: 3px solid #007bff;
+}
+
+.customization strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+    font-size: 12px;
+}
+
+.customization span {
+    display: inline-block;
+    margin-right: 15px;
+    margin-bottom: 3px;
+    font-size: 11px;
+    color: #666;
+}
+
+/* Status History Card */
+.status-history-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.status-history-card h3 {
+    margin: 0 0 20px 0;
+    color: #333;
+    font-size: 1.3rem;
+}
+
+.status-timeline {
+    position: relative;
+    padding-left: 30px;
+}
+
+.status-timeline::before {
+    content: '';
+    position: absolute;
+    left: 15px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: #e9ecef;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.timeline-marker {
+    position: absolute;
+    left: -22px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #007bff;
+    border: 3px solid white;
+    box-shadow: 0 0 0 2px #007bff;
+}
+
+.timeline-content {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 3px solid #007bff;
+}
+
+.timeline-status {
+    font-weight: bold;
+    color: #007bff;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.timeline-date {
+    color: #666;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.timeline-reason {
+    color: #333;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/* Delivery Info Card */
+.delivery-info-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.delivery-info-card h3 {
+    margin: 0 0 20px 0;
+    color: #333;
+    font-size: 1.3rem;
+}
+
+.delivery-address {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #28a745;
+}
+
+.delivery-address p {
+    margin: 5px 0;
+    color: #333;
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.btn-secondary,
+.btn-danger {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary {
+    background: #6c757d;
+    color: white;
+}
+
+.btn-danger {
+    background: #dc3545;
+    color: white;
+}
+
+.btn-secondary:hover,
+.btn-danger:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Loading and Error States */
+.loading,
+.error-message {
+    text-align: center;
+    padding: 60px 20px;
+    color: #666;
+}
+
+.error-message h2 {
+    color: #dc3545;
+    margin-bottom: 15px;
+}
+
+.error-message p {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.btn-back {
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.btn-back:hover {
+    background: #0056b3;
+    transform: translateY(-1px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .order-tracking-container {
+        padding: 15px;
+    }
+
+    .status-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .status-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 2rem;
+    }
+
+    .progress-labels {
+        font-size: 10px;
+    }
+
+    .progress-labels span {
+        padding: 3px;
+    }
+
+    .tracking-item,
+    .detail-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    .order-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .item-image {
+        align-self: center;
+    }
+
+    .status-timeline {
+        padding-left: 20px;
+    }
+
+    .timeline-marker {
+        left: -17px;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn-secondary,
+    .btn-danger {
+        width: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .tracking-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .order-number {
+        font-size: 1rem;
+    }
+
+    .status-content h2 {
+        font-size: 1.4rem;
+    }
+
+    .status-content p {
+        font-size: 1rem;
+    }
+
+    .progress-labels {
+        display: none;
+    }
+
+    .timeline-content {
+        padding: 10px;
+    }
+}

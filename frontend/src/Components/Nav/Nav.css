@@ -1,0 +1,150 @@
+/* Navigation Container */
+.navbar {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  background-color: #1976d2; /* Primary blue */
+  justify-content: center; /* Centers nav items horizontally */
+  align-items: center;
+  min-height: 60px;
+}
+
+/* Navigation Items */
+.nav-item {
+  margin: 0 15px;
+  list-style: none;
+}
+
+/* Navigation Links */
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+  display: block;
+}
+
+/* Hover and Active States */
+.nav-link:hover,
+.nav-link.active {
+  background-color: #388e3c; /* Primary green */
+  color: #fff;
+}
+
+/* Navigation Headings */
+.navbar h1 {
+  color: #fff;
+  font-size: 1.2rem;
+  margin: 0;
+  font-weight: bold;
+}
+
+/* Page Headings */
+h1, h2 {
+  color: #333;
+  font-size: 1.5rem;
+  margin: 20px 0;
+}
+
+/* Component Container Styles */
+.component-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+/* User Card Styles */
+.user-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.user-card h2 {
+  color: #333;
+  font-size: 1.3rem;
+  margin: 10px 0;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 5px;
+}
+
+/* Button Styles */
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button:active {
+  background-color: #004085;
+}
+
+/* Form Styles */
+.form-group {
+  margin: 15px 0;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+/* User List Styles */
+.user-list {
+  display: grid;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* Home Page Styles */
+.home-content ul {
+  list-style-type: disc;
+  margin-left: 20px;
+}
+
+.home-content li {
+  margin: 10px 0;
+  color: #555;
+}
+
+.home-content p {
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+/* General Layout */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}

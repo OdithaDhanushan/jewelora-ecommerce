@@ -1,0 +1,36 @@
+import React from 'react'
+import './Nav.css';
+import { Link } from 'react-router-dom';
+
+
+function Nav() {
+  return (
+    <div>
+        <ul className="navbar">
+            <li className="nav-item">
+                <Link to="/mainhome" className="nav-link">
+                    <h1>Home</h1>
+                </Link>
+            </li>
+            <li className="nav-item">
+                <Link to="/adduser" className="nav-link">
+                    <h1>Add User</h1>
+                </Link>
+            </li>
+            <li className="nav-item">
+                <Link to="/userdetails" className="nav-link">
+                    <h1>User Details</h1>
+                </Link>
+            </li>
+            <li className="nav-item">
+                <Link to="/contact" className="nav-link">
+                    <h1>Contact Us</h1>
+                </Link>
+            </li>
+        </ul>
+    </div>
+  );
+}
+
+export default Nav;
+
